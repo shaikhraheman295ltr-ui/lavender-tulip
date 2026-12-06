@@ -1,0 +1,13 @@
+.git/
+.venv/
+.vercel/
+__pycache__/
+*.mp4
+preview_*.png
+*.pyc
+
+# keep the deployed static site lean; source stays on GitHub
+*.py
+*.bat
+*.vsix
+requirements.txt

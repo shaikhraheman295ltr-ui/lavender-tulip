@@ -1,0 +1,8 @@
+.venv/
+.vscode/
+__pycache__/
+.vercel/
+preview_*.png
+*.mp4
+
+.vercel
